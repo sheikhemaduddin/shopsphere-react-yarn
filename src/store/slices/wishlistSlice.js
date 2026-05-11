@@ -1,0 +1,1 @@
+import{createSlice}from"@reduxjs/toolkit";const s=createSlice({name:"wishlist",initialState:{ids:[]},reducers:{toggleWishlist(state,{payload}){const i=state.ids.indexOf(payload);if(i>=0)state.ids.splice(i,1);else state.ids.push(payload);}}});export const{toggleWishlist}=s.actions;export default s.reducer;

@@ -1,0 +1,1 @@
+import{createSlice}from"@reduxjs/toolkit";const s=createSlice({name:"orders",initialState:{list:[]},reducers:{placeOrder(state,{payload}){state.list.unshift({...payload,id:"SS-"+Date.now(),status:"confirmed",placedAt:new Date().toISOString()});}}});export const{placeOrder}=s.actions;export default s.reducer;
